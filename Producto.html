@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module Producto</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">Producto</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:e%3A%5Ccd%5Cdocumentacion%5Cultramarinos_documentado%5Cproducto.py">e:\cd\documentacion\ultramarinos_documentado\producto.py</a></td></tr></table>
+    <p><span class="code">#from&nbsp;Proveedor&nbsp;import&nbsp;*&nbsp;--&gt;&nbsp;no&nbsp;hace&nbsp;falta&nbsp;ya&nbsp;que&nbsp;no&nbsp;lo&nbsp;usamos&nbsp;en&nbsp;esta&nbsp;clase</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="Producto.html#Producto">Producto</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="Producto">class <strong>Producto</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Esta&nbsp;clase&nbsp;proporciona&nbsp;funciones&nbsp;para&nbsp;gestionar&nbsp;los&nbsp;productos&nbsp;de&nbsp;una&nbsp;pequeña&nbsp;tienda&nbsp;de&nbsp;barrio.<br>
+Incluye&nbsp;los&nbsp;siguientes&nbsp;métodos:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;El&nbsp;constructor&nbsp;con&nbsp;los&nbsp;atributos&nbsp;'nome',&nbsp;'precio',&nbsp;'cantidade'&nbsp;y&nbsp;'proveedores'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Métodos&nbsp;get&nbsp;de&nbsp;los&nbsp;atributos&nbsp;('nome',&nbsp;'precio'&nbsp;y&nbsp;'cantidade'):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;getNome<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;getPrecio<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;getCantidade<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;para&nbsp;dar&nbsp;de&nbsp;alta&nbsp;un&nbsp;producto:&nbsp;AltaProducto&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;para&nbsp;registrar&nbsp;una&nbsp;venta:&nbsp;Venta<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;para&nbsp;actualizar&nbsp;el&nbsp;stock&nbsp;cuando&nbsp;se&nbsp;realiza&nbsp;una&nbsp;venta:&nbsp;ActualizaStockVenta<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;para&nbsp;saber&nbsp;si&nbsp;un&nbsp;producto&nbsp;en&nbsp;concreto&nbsp;existe:&nbsp;BuscaProducto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;para&nbsp;actualizar&nbsp;el&nbsp;stock&nbsp;directamente:&nbsp;ActualizaStock<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Método&nbsp;que&nbsp;visualiza&nbsp;todos&nbsp;los&nbsp;productos:&nbsp;VisualizaDatos<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="Producto-ActualizaStock"><strong>ActualizaStock</strong></a>(self)</dt><dd><span class="code">Método&nbsp;para&nbsp;actualizar&nbsp;el&nbsp;stock&nbsp;de&nbsp;un&nbsp;producto&nbsp;directamente.</span></dd></dl>
+
+<dl><dt><a name="Producto-ActualizaStockVenta"><strong>ActualizaStockVenta</strong></a>(self, cantidadeproducto)</dt><dd><span class="code">Método&nbsp;utilizado&nbsp;en&nbsp;la&nbsp;funcion&nbsp;Venta&nbsp;para&nbsp;actualizar&nbsp;el&nbsp;stock&nbsp;cuando&nbsp;se&nbsp;realiza&nbsp;una&nbsp;venta.<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;cantidadeproducto:&nbsp;indica&nbsp;las&nbsp;unidades&nbsp;que&nbsp;se&nbsp;compran&nbsp;del&nbsp;producto&nbsp;y&nbsp;por&nbsp;lo&nbsp;tanto&nbsp;las&nbsp;que&nbsp;se&nbsp;restan&nbsp;del&nbsp;stock.</span></dd></dl>
+
+<dl><dt><a name="Producto-__init__"><strong>__init__</strong></a>(self)</dt><dd><span class="code">Constructor&nbsp;que&nbsp;inicializa&nbsp;un&nbsp;objeto&nbsp;con&nbsp;los&nbsp;atributos:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'nome':&nbsp;llama&nbsp;al&nbsp;método&nbsp;getNome&nbsp;--&gt;&nbsp;Indica&nbsp;el&nbsp;nombre&nbsp;del&nbsp;producto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'precio':&nbsp;llama&nbsp;al&nbsp;método&nbsp;getPrecio&nbsp;--&gt;&nbsp;Indica&nbsp;el&nbsp;precio&nbsp;del&nbsp;producto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'cantidade':&nbsp;llama&nbsp;al&nbsp;método&nbsp;getCantidade&nbsp;--&gt;&nbsp;Indica&nbsp;la&nbsp;cantidad&nbsp;de&nbsp;stock&nbsp;del&nbsp;producto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'proveedores':&nbsp;inicializa&nbsp;una&nbsp;lista&nbsp;vacia&nbsp;--&gt;&nbsp;Es&nbsp;la&nbsp;lista&nbsp;de&nbsp;proveedores&nbsp;que&nbsp;se&nbsp;encargan&nbsp;de&nbsp;la&nbsp;distribución&nbsp;de&nbsp;este&nbsp;producto</span></dd></dl>
+
+<hr>
+Static methods defined here:<br>
+<dl><dt><a name="Producto-AltaProducto"><strong>AltaProducto</strong></a>(totalproductos)</dt><dd><span class="code">Método&nbsp;que&nbsp;da&nbsp;de&nbsp;alta&nbsp;un&nbsp;nuevo&nbsp;producto&nbsp;y&nbsp;lo&nbsp;añade&nbsp;a&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;productos.<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;totalproductos:&nbsp;lista&nbsp;que&nbsp;incluye&nbsp;todos&nbsp;los&nbsp;productos&nbsp;(objetos)&nbsp;de&nbsp;la&nbsp;tienda.</span></dd></dl>
+
+<dl><dt><a name="Producto-BuscaProducto"><strong>BuscaProducto</strong></a>(listaproductos, productobuscar)</dt><dd><span class="code">Método&nbsp;para&nbsp;saber&nbsp;si&nbsp;un&nbsp;producto&nbsp;en&nbsp;concreto&nbsp;existe.<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;listaproductos:&nbsp;lista&nbsp;que&nbsp;incluye&nbsp;todos&nbsp;los&nbsp;productos&nbsp;(objetos)&nbsp;de&nbsp;la&nbsp;tienda.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;productobuscar:&nbsp;nombre&nbsp;del&nbsp;producto&nbsp;que&nbsp;queremos&nbsp;comprobar&nbsp;que&nbsp;exista.<br>
+Return:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Devuelve&nbsp;el&nbsp;producto&nbsp;de&nbsp;tipo&nbsp;objeto&nbsp;si&nbsp;existe&nbsp;y&nbsp;si&nbsp;no&nbsp;devuelve&nbsp;None.</span></dd></dl>
+
+<dl><dt><a name="Producto-Venta"><strong>Venta</strong></a>(listaproductos)</dt><dd><span class="code">Método&nbsp;que:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Registra&nbsp;una&nbsp;venta&nbsp;que&nbsp;puede&nbsp;incluir&nbsp;varios&nbsp;productos<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Valida&nbsp;que&nbsp;esos&nbsp;productos&nbsp;existen&nbsp;y&nbsp;están&nbsp;en&nbsp;stock<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Actualiza&nbsp;el&nbsp;stock&nbsp;tras&nbsp;la&nbsp;venta&nbsp;de&nbsp;cada&nbsp;producto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Indica&nbsp;el&nbsp;importe&nbsp;total&nbsp;de&nbsp;la&nbsp;venta<br>
+Args:&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;listaproductos:&nbsp;lista&nbsp;que&nbsp;incluye&nbsp;todos&nbsp;los&nbsp;productos&nbsp;(objetos)&nbsp;de&nbsp;la&nbsp;tienda.</span></dd></dl>
+
+<dl><dt><a name="Producto-VisualizaDatos"><strong>VisualizaDatos</strong></a>(listaproductos)</dt><dd><span class="code">Método&nbsp;que&nbsp;visualiza&nbsp;todos&nbsp;los&nbsp;productos&nbsp;existentes&nbsp;en&nbsp;la&nbsp;lista&nbsp;de&nbsp;productos.<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;listaproductos:&nbsp;lista&nbsp;que&nbsp;incluye&nbsp;todos&nbsp;los&nbsp;productos&nbsp;(objetos)&nbsp;de&nbsp;la&nbsp;tienda.</span></dd></dl>
+
+<dl><dt><a name="Producto-getCantidade"><strong>getCantidade</strong></a>()</dt><dd><span class="code">Return:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Devuelve&nbsp;la&nbsp;cantidad&nbsp;en&nbsp;stock&nbsp;del&nbsp;producto</span></dd></dl>
+
+<dl><dt><a name="Producto-getNome"><strong>getNome</strong></a>()</dt><dd><span class="code">Return:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Devuelve&nbsp;el&nbsp;nombre&nbsp;del&nbsp;producto</span></dd></dl>
+
+<dl><dt><a name="Producto-getPrecio"><strong>getPrecio</strong></a>()</dt><dd><span class="code">Return:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Devuelve&nbsp;el&nbsp;precio&nbsp;del&nbsp;producto</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>
