@@ -1,4 +1,4 @@
-# Gestión de Productos - Tienda de Barrio
+# Gestión de Productos - Tienda de Barrio Ultramarinos
 
 **Descripción:**  
 Este proyecto es una aplicación en Python para gestionar los productos de una pequeña tienda de barrio. Permite agregar productos, registrar ventas, actualizar el stock y visualizar la información de los productos disponibles.
